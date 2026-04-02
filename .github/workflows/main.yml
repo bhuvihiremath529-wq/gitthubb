@@ -1,0 +1,8 @@
+name: git examples
+ push:
+    Branches: [main]
+  jobs:
+     demo:
+        name: chechout repository
+        run-name: echo "test.java"
+        
